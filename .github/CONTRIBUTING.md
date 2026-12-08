@@ -4,13 +4,16 @@
 
 ## 添加插件
 
-1. 在 plugins/v126 下新建 作者名(如：Hd)
+1. 在 plugins/v127 下新建 作者名(如：Hd)
 2. 在 作者名(如：Hd) 下新建 插件名(如：DemoPlugin)
 3. 在 插件名(如：DemoPlugin) 下新建 info.prop、 main.java、readme.md 三个文件
 4. 为 info.prop、 main.java、readme.md 三个文件添加内容
     - info.prop: 插件信息，具体可参考已有插件
     - main.java: 插件主类，具体可参考已有插件
     - readme.md: 插件说明，具体可参考已有插件
+    - 文件名区分大小写，必须与上述名称完全一致
+    - `author` 多位时, 统一使用 `&` 分隔
+    - `updateTime` 使用 `YYYYMMDD` 格式
 5. 默认所有插件协议为APL-2.0，如需更改可自行在插件目录下添加 LICENSE 文件
 
 ## 提交相关
